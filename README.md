@@ -27,6 +27,8 @@ Previously, I co-founded a robotics startup and led avionics R&D. I'm a co-inven
 
 [Explore the projects and architecture →](https://lucasgmarques.com)
 
+[Verifying AI fixes](https://lucasgmarques.com/articles/verify-ai-code-fixes) · [AI print approval](https://lucasgmarques.com/articles/ai-print-approval) · [SCARA calibration](https://lucasgmarques.com/articles/scara-calibration) · [Swarm print scheduling](https://lucasgmarques.com/articles/swarm-print-scheduling)
+
 ## Technical toolkit
 
 - **Languages:** Python · TypeScript · JavaScript · C++
